@@ -193,5 +193,17 @@
     "map": "",
     "image": "/food/sichuan-fish.jpg",
     "address": "四川省成都市武侯区肖家河中街32号"
+  },
+  {
+    "name": "阿吉饭店",
+    "city": "嘉善",
+    "status": "visited",
+    "score": 9,
+    "dishes": [
+      "香酥鸡",
+      "三鲜汤",
+      "手撕羊排"
+    ],
+    "address": "嘉善县环东南路838号"
   }
 ]
